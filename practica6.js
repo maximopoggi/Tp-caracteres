@@ -1,6 +1,5 @@
 let email = prompt("Ingrese su dirección de correo electrónico:");
  
-// trim() elimina espacios accidentales, toLowerCase() para comparar sin importar mayúsculas
 let emailcompleto = email.trim().toLowerCase();
  
 if (emailcompleto.includes("@gmail.com")) {
